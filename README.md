@@ -1,6 +1,6 @@
 # Rich Lu
 
-I’m a product leader who brings clarity to ambiguous, high-stakes AI challenges. I quickly turn that clarity into product strategy and lead teams that build products driving billions of dollars in revenue and hundreds of millions of transactions. Former ML data engineer with an MBA from Northwestern Kellogg.
+I’m a product leader who brings clarity to ambiguous, high-stakes AI challenges. I quickly turn that clarity into product strategy and lead teams that build products driving billions of dollars in revenue and hundreds of millions in usage. Former ML data engineer with an MBA from Northwestern Kellogg.
 
 [GitHub](https://github.com/richl0777) · [LinkedIn](https://www.linkedin.com/in/richardyubolu)
 
