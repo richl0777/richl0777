@@ -1,6 +1,6 @@
 # Rich Lu
 
-Product leader and former ML engineer who turns frontier AI into products that win customers and scale. Founded Zorro AI and scaled it from 0 to 200M+ agentic transactions, built an agentic growth system that lifts conversion 5×, and unified enterprise ML platforms for regulated markets.
+I’m a product leader who brings clarity to ambiguous, high-stakes AI challenges. I quickly turn that clarity into product strategy and lead teams that build products driving billions of dollars in revenue and hundreds of millions of transactions. Former ML data engineer with an MBA from Northwestern Kellogg.
 
 [GitHub](https://github.com/richl0777) · [LinkedIn](https://www.linkedin.com/in/richardyubolu)
 
